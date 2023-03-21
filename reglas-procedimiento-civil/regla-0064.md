@@ -1,0 +1,2 @@
+# Regla 64. Sustitución del juez o de la jueza
+Si por razón de muerte, enfermedad, retiro o por cualquier otra razón, un juez o una jueza no puede continuar entendiendo en un asunto, otro juez o jueza podrá actuar en su lugar, pero si de haber comenzado o concluido el juicio, éste o ésta se convence de que no puede desempeñar dichos deberes sin la celebración de un nuevo juicio sobre todos o parte de los hechos, o sin oír nuevamente a algún testigo, podrá tomar las medidas que sean necesarias para resolver el pleito.

@@ -1,0 +1,2 @@
+# Regla 18. Acumulación indebida de partes
+La acumulación indebida de partes no constituirá un motivo para desestimar un pleito. Cualquier parte podrá ser incluida o eliminada por orden del tribunal, a iniciativa de éste o por una moción de parte en cualquier estado del procedimiento, bajo las condiciones que sean justas. Cualquier reclamación contra una parte puede ser separada y proseguirse independientemente.
