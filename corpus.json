@@ -1,0 +1,21 @@
+{
+ "corpus": "pr/national/acts",
+ "path": "puerto-rico/national/acts",
+ "acts": 12,
+ "future_branch": "futuro",
+ "publisher": "Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual",
+ "name": "Puerto Rico",
+ "code": "PR",
+ "language": "es",
+ "coverage": "12 acts, 12 dated versions from 2024-04-15 to 2026-08-21; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2024-04-15",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
