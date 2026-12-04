@@ -15,6 +15,8 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 Each act is a folder named after it, with one file per provision and a `README.md` that lists them (`ley-80-1976-despidos/art-0001.md` is Artículo 1 of the Ley sobre Despidos Injustificados, Ley 80-1976; `constitucion/art-02-sec-07.md` is Article II, Section 7 of the Constitution).
 
+Laws 1879–2026 by approval date: see [puerto-rico-law-leyes](https://github.com/lexifina/puerto-rico-law-leyes).
+
 The text is in Spanish, as the OGP compiles it. An English translation is not part of this record.
 
 ## Questions as git commands

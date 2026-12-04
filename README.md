@@ -15,6 +15,8 @@ Forma parte de [lexifina/global-law](https://github.com/lexifina/global-law), un
 
 Cada norma es una carpeta con su nombre, con un archivo por disposición y un `README.md` que las enumera (`ley-80-1976-despidos/art-0001.md` es el Artículo 1 de la Ley sobre Despidos Injustificados, Ley 80-1976; `constitucion/art-02-sec-07.md` es el Artículo II, Sección 7 de la Constitución).
 
+Leyes 1879–2026 por fecha de aprobación: ver [puerto-rico-law-leyes](https://github.com/lexifina/puerto-rico-law-leyes).
+
 El texto está en español, tal como lo compila la OGP. Una traducción al inglés no forma parte de este registro.
 
 ## Preguntas como comandos de git
