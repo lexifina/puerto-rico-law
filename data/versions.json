@@ -72,6 +72,20 @@
    ]
   },
   {
+   "slug": "reglas-procedimiento-civil",
+   "short": "Reglas de Procedimiento Civil",
+   "title": "Reglas de Procedimiento Civil de Puerto Rico de 2009 (según enmendadas)",
+   "url": "https://poderjudicial.pr/Documentos/SecretariadoConf/Reglas-de-Proc-Civil.pdf",
+   "versions": [
+    {
+     "from": "2023-03-21",
+     "units": 334,
+     "source_url": "https://poderjudicial.pr/Documentos/SecretariadoConf/Reglas-de-Proc-Civil.pdf",
+     "sha256": "1502b6ede6639914dbe2fafc696a09e12a4adeaef21c6c284cdd3e6493e2615a"
+    }
+   ]
+  },
+  {
    "slug": "reglas-evidencia",
    "short": "Reglas de Evidencia",
    "title": "Reglas de Evidencia de Puerto Rico de 2009 (según enmendadas)",
