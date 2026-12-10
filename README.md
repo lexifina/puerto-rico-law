@@ -80,7 +80,7 @@ La única versión de cada norma es su "oldest version available" (la versión m
 
 Véase [`LICENSE`](LICENSE). La OGP no indica ninguna licencia para sus compilaciones; la atribución es "Source: Oficina de Gerencia y Presupuesto, Gobierno de Puerto Rico." Las herramientas y la documentación de Lexifina en este repositorio están bajo la licencia MIT.
 
-Ningún modelo de IA escribió, tradujo ni corrigió texto jurídico, y ninguno se ejecuta al construir el historial; los scripts los escribió Claude Code con Claude Opus 5.5 (véase [`REPRODUCE.md`](REPRODUCE.md)).
+Ningún modelo de IA escribió, tradujo ni corrigió texto jurídico, y ninguno se ejecuta al construir el historial; los scripts los escribió an AI model con an AI model (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 

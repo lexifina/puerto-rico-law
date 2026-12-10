@@ -70,6 +70,6 @@ corpus = {
  'decisions': ['One version only: the OGP copy dated by its own revision date (15 April 2024); history before that is not reconstructed.',
    'Page headers and footers of the PDF were removed; wrapped lines were joined into paragraphs; a paragraph split by a page break was rejoined.',
    'Language: Spanish, the official language of this text; no English official text was used.'],
- 'ai_use': ['Claude Code wrote the parser; it did not write or alter any legal text.']}
+ 'ai_use': ['An AI model wrote the parser; it did not write or alter any legal text.']}
 (here / 'corpus.json').write_text(json.dumps(corpus, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
 print(len(units), 'units'); print(list(units)[:6])

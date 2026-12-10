@@ -80,7 +80,7 @@ Each act's one version is its "oldest version available", credited to the publis
 
 See [`LICENSE`](LICENSE). The OGP states no licence for its compilations; the attribution is "Source: Oficina de Gerencia y Presupuesto, Gobierno de Puerto Rico." Lexifina's tooling and documentation in this repository are under the MIT licence.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
